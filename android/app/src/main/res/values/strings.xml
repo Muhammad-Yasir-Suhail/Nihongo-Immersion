@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Nihongo Immersion</string>
+    <string name="widget_name">Kanji card</string>
+    <string name="widget_desc">A kanji with its reading, romaji, meaning and voice. Changes each time you unlock.</string>
+    <string name="widget_settings">Kanji widget settings</string>
+    <string name="speak">Play pronunciation</string>
+    <string name="next">Next kanji</string>
+    <string name="channel_card">Lock-screen kanji card</string>
+    <string name="channel_card_desc">Shows the current kanji on your lock screen.</string>
+    <string name="channel_bg">Kanji updates running</string>
+    <string name="channel_bg_desc">Needed to change the kanji when you unlock your phone.</string>
+</resources>
